@@ -3,7 +3,7 @@
 **Hybrid Cross-Encoder Retrieval-Augmented Generation for Medical Question Answering**
 
 > IIIT Una · School of Computing  
-> Mukul Bedwa · Nishtha Hooda · Vikram Kumar · Nedal Ababneh  
+> Mukul Bedwa · Nishtha Hooda · Vikram Kumar  
 > Funded by HIMCOSTE
 
 ---
