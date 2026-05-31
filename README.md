@@ -3,7 +3,7 @@
 **Hybrid Cross-Encoder Retrieval-Augmented Generation for Medical Question Answering**
 
 > IIIT Una · School of Computing  
-> Nikhil · Nishtha Hooda · Vikram Kumar · Nedal Ababneh  
+> Mukul Bedwa · Nishtha Hooda · Vikram Kumar · Nedal Ababneh  
 > Funded by HIMCOSTE
 
 ---
@@ -160,15 +160,7 @@ python -m experiments.evaluation --start 0 --end 100
 
 ## Citation
 
-If you use HyCeRAG in your research, please cite:
 
-```bibtex
-@article{hycerag2025,
-  title   = {HyCeRAG: Hybrid Cross-Encoder Retrieval-Augmented Generation for Medical QA},
-  author  = {Nikhil and Hooda, Nishtha and Kumar, Vikram and Ababneh, Nedal},
-  year    = {2025},
-  note    = {IIIT Una, School of Computing. Funded by HIMCOSTE.}
-}
 ```
 
 ---
